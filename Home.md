@@ -49,6 +49,16 @@ Proper indentation is very important to increase the readability of the code.
 
 All functions that encountering an error condition should either return a 0 or 1 for simplifying the debugging.
 
+
+## Methodology - SCRUM
+The methodology we used when developing our app was SCRUM, which is an AGILE process framework.
+We did it “by the book”, we first planned our project and then fragmented it into several parts, goals. We had a product backlog which was very helpful, it was pretty much a To Do List or a Wish List for our app. Each of us had certain tasks and deadlines for each sprint and we managed to follow them quite well. The work was split evenly. As for the coding part, we started from the basic functionalities and when we had our working features we upgraded them until they reached the desired model. We tried to have the daily scrums, but we ended up just talking on our group chat whenever there was something to talk about, like an update, an issue or just asking for opinions. 
+
+## Design pattern – Structural Pattern
+The design pattern we used when developing our app was a Structural Pattern.
+We chose to work this way because in our opinion it is more efficient and easier to code. We wanted to rely on the concept of inheritance and interfaces to allow multiple objects or classes to work together and form a single working whole.
+
+
 ## Class diagram
 
 The class diagram for our project can be found at the following link.
